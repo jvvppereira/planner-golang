@@ -1,4 +1,4 @@
-FROM golang:1.27.4-alpine3.24
+FROM golang:1.28rc1-alpine3.25
 
 WORKDIR /planner-golang
 
